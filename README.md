@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Backend`**
 
-Tenho 19 anos e atualmente curso Engenharia de Software na UNINTER.
+Tenho 20 anos e atualmente curso Engenharia de Software na UNINTER.
 Sou apaixonado por tecnologia desde pequeno e, hoje, foco meus estudos e projetos em Desenvolvimento Backend com Java e Spring Boot.
 
 Busco evoluir constantemente minhas habilidades e compartilhar projetos que mostrem minha jornada como desenvolvedor.
